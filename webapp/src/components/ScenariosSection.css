@@ -1,0 +1,92 @@
+.scenarios-section {
+  padding: 5rem 2rem;
+  background-color: var(--bg);
+}
+
+.scenarios-container {
+  display: flex;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.tabs-sidebar {
+  flex: 0 0 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.tab-button {
+  background-color: transparent;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: left;
+  font-family: var(--sans);
+  font-size: 1rem;
+  color: var(--text);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tab-button:hover {
+  background-color: var(--accent-bg);
+  border-color: var(--accent-border);
+}
+
+.tab-button.active {
+  background-color: var(--accent);
+  color: var(--white);
+  border-color: var(--accent);
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(255, 153, 51, 0.3);
+}
+
+.scenario-content {
+  flex: 1;
+  min-width: 0;
+  background-color: var(--accent-bg);
+  border-radius: 12px;
+  padding: 2rem;
+  border: 1px solid var(--border);
+}
+
+@media (prefers-color-scheme: dark) {
+  .scenario-content {
+    background-color: #1a1a1a;
+  }
+}
+
+.scenario-header h3 {
+  color: var(--text-h);
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+
+.scenario-header p {
+  color: var(--text);
+  margin-bottom: 2rem;
+}
+
+.scenario-chart {
+  margin-bottom: 0;
+}
+
+@media (max-width: 860px) {
+  .scenarios-container {
+    flex-direction: column;
+  }
+  
+  .tabs-sidebar {
+    flex-direction: row;
+    flex-wrap: wrap;
+    flex: auto;
+  }
+  
+  .tab-button {
+    flex: 1 1 auto;
+    text-align: center;
+  }
+}
